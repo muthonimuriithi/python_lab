@@ -1,4 +1,4 @@
-from utils import square, is_even, celcius_to_fahrenheit
+from utils import square, is_even, celcius_to_fahrenheit, greeting_name
 
 number = int(input("Enter a number: "))
 
@@ -11,3 +11,6 @@ else:
 
 Fahrenheit = celcius_to_fahrenheit(number)
 print("Fahrenheit equivalent:", celcius_to_fahrenheit(number))
+
+name = input("Enter your name: ")
+print(greeting_name(name))
